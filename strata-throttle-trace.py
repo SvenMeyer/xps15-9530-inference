@@ -77,7 +77,7 @@ def sampler():
 for fn in (gpu_loop,probe_loop,btop_loop,sampler): threading.Thread(target=fn,daemon=True).start()
 time.sleep(3)
 def ask(p,mt=700):
-    body=json.dumps({"model":"qwen3.8-flash-next-iq3_s","max_tokens":mt,"seed":7,"stream":True,"messages":[{"role":"user","content":p}]}).encode()
+    body=json.dumps({"model":os.environ.get("TRACE_MODEL","qwen3.8-flash-next-iq3_s"),"max_tokens":mt,"seed":7,"stream":True,"messages":[{"role":"user","content":p}]}).encode()
     first=last=None;n=0;t0=time.time()
     with urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:8099/v1/chat/completions",body,{"Content-Type":"application/json"}),timeout=900) as r:
         for raw in r:
