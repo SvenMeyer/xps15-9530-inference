@@ -30,10 +30,12 @@ cpf reports/*.py reports/*.json reports/*.md reports/*.html "$DST/reports/"
 rm -f "$DST"/reports/*post-draft*.md   # drafts of community posts stay private
 cpf reports/charts/*.svg "$DST/reports/charts/"
 
-# patches: llama.cpp, BenchKit (diff against v0.2.0 + new mcode agent), PatchEval dataset fix
+# patches: llama.cpp, BenchKit (diff against v0.2.0, incl. committed local work; also on github.com/SvenMeyer/BenchKit
+# branch xps15-local-patches), PatchEval dataset fix
 cpf *.patch "$DST/patches/"
-git -C benchkit-src/BenchKit diff > "$DST/patches/benchkit-v0.2.0-local.diff"
+git -C benchkit-src/BenchKit diff v0.2.0 > "$DST/patches/benchkit-v0.2.0-local.diff"
 cpf benchkit-src/BenchKit/src/benchkit/mcode_agent.py "$DST/patches/benchkit-mcode_agent.py"
+cpf benchkit-src/BenchKit/src/benchkit/claude_agent.py "$DST/patches/benchkit-claude_agent.py"
 cpf patcheval-dataset/pilot-20-local1/hidden-tests/pygments-2828.patch "$DST/patches/patcheval-pygments-2828-hidden-test.patch"
 
 # raw BenchKit results (full agent transcripts in results.json)
