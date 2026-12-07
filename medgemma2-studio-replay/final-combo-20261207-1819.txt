@@ -1,0 +1,6 @@
+VRAM with model + drafter: 7704 MiB
+follow-up (Studio request) try1: tokens=1696 finish=stop content=4438ch reasoning=2604ch tools=[] tg=25.7 draft 1049/2584
+follow-up (Studio request) try2: tokens=1195 finish=stop content=4462ch reasoning=667ch tools=[] tg=14.5 draft 705/1956
+follow-up (Studio request) try3: tokens=1724 finish=stop content=4943ch reasoning=1918ch tools=[] tg=18.0 draft 1054/2676
+follow-up (Studio request) try4: tokens=1902 finish=stop content=4594ch reasoning=2852ch tools=[] tg=18.2 draft 1159/2968
+first question try1: tokens=1914 finish=stop content=5412ch reasoning=2631ch tools=[] tg=15.5 draft 1227/2748

@@ -1,0 +1,11 @@
+detokenize 1/106/50: ['<eos>', '<turn|>', '<|tool_response>']
+follow-up tools+think (Studio): first-token top6 [id100'<|channel>':-0.39, id1'':-1.15, id10081'Since':-5.45, id184'<h1>':-6.66, id123894'Continuing':-7.82, id43929'Taking':-8.13]
+   30 samples @temp1: {(100, '<|channel>'): 22, (1, ''): 8}
+follow-up no-tools+think: first-token top6 [id100'<|channel>':-0.17, id1'':-1.84, id101'<channel|>':-7.47, id184'<h1>':-8.14, id10081'Since':-8.35, id123894'Continuing':-8.84]
+   30 samples @temp1: {(100, '<|channel>'): 26, (1, ''): 4}
+follow-up tools+think-off: first-token top6 [id43929'Taking':-0.84, id8409'While':-1.66, id818'The':-2.08, id10354'###':-2.11, id28911'Whether':-2.88, id2094'This':-3.79]
+   30 samples @temp1: {(43929, 'Taking'): 19, (28911, 'Whether'): 1, (10354, '###'): 6, (8409, 'While'): 4}
+follow-up no-tools+think-off: first-token top6 [id43929'Taking':-0.67, id10354'###':-1.63, id8409'While':-2.15, id818'The':-2.20, id2021'To':-4.11, id28911'Whether':-4.15]
+   30 samples @temp1: {(43929, 'Taking'): 19, (8409, 'While'): 4, (818, 'The'): 3, (10354, '###'): 4}
+first-turn tools+think: first-token top6 [id100'<|channel>':-0.00, id45518'thought':-12.91, id48'<|tool_call>':-17.76, id101'<channel|>':-19.34, id6372'That':-19.87, id236820'<':-20.48]
+   30 samples @temp1: {(100, '<|channel>'): 30}

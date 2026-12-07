@@ -1,0 +1,25 @@
+[A] eos banned - follow-up tools+think first token, 30 samples: {(100, '<|channel>'): 30}
+Traceback (most recent call last):
+  File "<stdin>", line 17, in <module>
+  File "<stdin>", line 5, in post
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+[B] nodraft temp=0.0: tg mean 27.67 t/s (runs 27.3, 28.3, 27.4)
+[B] nodraft temp=1.0: tg mean 20.79 t/s (runs 26.2, 26.0, 10.2)
+[B] mtp temp=0.0: tg mean 32.23 t/s (runs 33.4, 33.1, 30.2) draft acc 1033/1987=0.52
+[B] mtp temp=1.0: tg mean 22.47 t/s (runs 11.1, 26.3, 30.1) draft acc 987/2172=0.45
+# done Mon 07 Dec 2026 18:11:25 AEDT

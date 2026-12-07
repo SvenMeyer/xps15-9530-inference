@@ -1,0 +1,14 @@
+pos0: chosen='<|channel>' top5='<|channel>':-0.394, '':-1.147, 'Since':-5.448, '<h1>':-6.661, 'Continuing':-7.818
+pos1: chosen='thought' top5='thought':-0.000, '\n':-9.384, 'user':-12.383, '':-13.247, ' thought':-13.548
+pos2: chosen='\n' top5='\n':-0.001, '*':-7.724, '**':-8.075, 'The':-10.404, '>':-11.713
+pos3: chosen='SI' top5='The':-0.599, 'I':-1.714, '*':-2.822, 'Thinking':-3.035, 'SI':-3.050
+stop_type: limit stopping_word:  tokens_predicted: 4
+exact(tools,think,reasoning-hist) try1: completion_tokens=800 finish=length content=2934ch reasoning=585ch tool_calls=[]
+exact(tools,think,reasoning-hist) try2: completion_tokens=1 finish=stop content=0ch reasoning=0ch tool_calls=[]
+exact(tools,think,reasoning-hist) try3: completion_tokens=1 finish=stop content=0ch reasoning=0ch tool_calls=[]
+no-tools try1: completion_tokens=800 finish=length content=1276ch reasoning=1870ch tool_calls=[]
+no-tools try2: completion_tokens=800 finish=length content=352ch reasoning=2608ch tool_calls=[]
+tools,no-reasoning-hist try1: completion_tokens=800 finish=length content=113ch reasoning=3117ch tool_calls=[]
+tools,no-reasoning-hist try2: completion_tokens=1 finish=stop content=0ch reasoning=0ch tool_calls=[]
+tools,think-off try1: completion_tokens=800 finish=length content=3344ch reasoning=0ch tool_calls=[]
+tools,think-off try2: completion_tokens=800 finish=length content=3419ch reasoning=0ch tool_calls=[]

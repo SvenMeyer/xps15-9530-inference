@@ -1,0 +1,7 @@
+first token, follow-up tools+think, 30 samples: {(100, '<|channel>'): 30}
+follow-up (Studio request) try1: tokens=1320 finish=stop content=4691ch reasoning=1008ch tool_calls=[] tg=26.4
+follow-up (Studio request) try2: tokens=245 finish=tool_calls content=0ch reasoning=895ch tool_calls=['web_search', 'web_search'] tg=25.8
+follow-up (Studio request) try3: tokens=1347 finish=stop content=4965ch reasoning=750ch tool_calls=[] tg=13.8
+first question try1: tokens=294 finish=tool_calls content=0ch reasoning=1039ch tool_calls=['web_search'] tg=26.7
+first question try2: tokens=1876 finish=stop content=5111ch reasoning=2829ch tool_calls=[] tg=16.8
+first question try3: tokens=1737 finish=stop content=4720ch reasoning=2764ch tool_calls=[] tg=16.7
