@@ -1,0 +1,14 @@
+== llama-bench
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7859 MiB):
+  Device 0: NVIDIA GeForce RTX 4070 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 7859 MiB
+load_backend: loaded CUDA backend from /home/sum/.unsloth/llama.cpp/build/bin/libggml-cuda.so
+load_backend: loaded RPC backend from /home/sum/.unsloth/llama.cpp/build/bin/libggml-rpc.so
+load_backend: loaded CPU backend from /home/sum/.unsloth/llama.cpp/build/bin/libggml-cpu-alderlake.so
+| model                          |       size |     params | backend    | ngl | type_k | type_v |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -----: | -----: | --: | --------------: | -------------------: |
+| gemma4 E4B Q6_K                |   6.89 GiB |     7.52 B | CUDA       |  99 |   q8_0 |   q8_0 |   1 |           pp512 |     5099.85 ± 641.09 |
+| gemma4 E4B Q6_K                |   6.89 GiB |     7.52 B | CUDA       |  99 |   q8_0 |   q8_0 |   1 |           tg128 |         38.26 ± 0.33 |
+| gemma4 E4B Q6_K                |   6.89 GiB |     7.52 B | CUDA       |  99 |   q8_0 |   q8_0 |   1 |  pp512 @ d16384 |      3520.22 ± 42.72 |
+| gemma4 E4B Q6_K                |   6.89 GiB |     7.52 B | CUDA       |  99 |   q8_0 |   q8_0 |   1 |  tg128 @ d16384 |         31.10 ± 0.15 |
+
+build: 19c1e868c (13029)

@@ -1,0 +1,7 @@
+[v-nodraft] 0.01.518.245 W load_hparams: image max tokens is capped to 280 by default, the model supports up to 1120
+[v-nodraft] 0.01.518.247 W load_hparams: use --image-max-tokens to raise it, this needs more memory
+[v-mtp2] 0.01.902.240 W load_hparams: image max tokens is capped to 280 by default, the model supports up to 1120
+[v-mtp2] 0.01.902.242 W load_hparams: use --image-max-tokens to raise it, this needs more memory
+[v-mtp4] 0.01.896.368 W load_hparams: image max tokens is capped to 280 by default, the model supports up to 1120
+[v-mtp4] 0.01.896.370 W load_hparams: use --image-max-tokens to raise it, this needs more memory
+[v-hires] #12 0x00007fc4ef6d6e82 in mtmd_encode_impl(mtmd_context*, mtmd_image_tokens const*, std::vector<float, std::allocator<float> >&) () from /home/sum/.unsloth/llama.cpp/build/bin/libmtmd.so.1

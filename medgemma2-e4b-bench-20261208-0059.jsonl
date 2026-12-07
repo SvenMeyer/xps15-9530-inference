@@ -1,0 +1,35 @@
+{"arm": "t-nodraft", "vram_mib": 6032}
+{"arm": "t-nodraft", "test": "text t0 p0", "t0": 1796651986.2863288, "t1": 1796652000.374602, "tg": 36.99641257878028, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-nodraft", "test": "text t0 p1", "t0": 1796652000.374739, "t1": 1796652014.199903, "tg": 37.11839241767853, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-nodraft", "test": "text t0 p2", "t0": 1796652014.1999843, "t1": 1796652028.0312045, "tg": 37.099536459079395, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-nodraft", "test": "text t1 p0", "t0": 1796652028.031327, "t1": 1796652042.040477, "tg": 36.64406089052526, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-nodraft", "test": "text t1 p1", "t0": 1796652042.040585, "t1": 1796652056.0211892, "tg": 36.70153599878418, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-nodraft", "test": "text t1 p2", "t0": 1796652056.0212493, "t1": 1796652071.4894557, "tg": 33.1586846163949, "n": 512, "draft_n": 0, "draft_acc": 0}
+{"arm": "t-mtp2", "vram_mib": 6452}
+{"arm": "t-mtp2", "test": "text t0 p0", "t0": 1796652082.0232887, "t1": 1796652092.169624, "tg": 52.79987071781166, "n": 512, "draft_n": 515, "draft_acc": 253}
+{"arm": "t-mtp2", "test": "text t0 p1", "t0": 1796652092.1697226, "t1": 1796652102.289626, "tg": 50.855006008553794, "n": 512, "draft_n": 533, "draft_acc": 244}
+{"arm": "t-mtp2", "test": "text t0 p2", "t0": 1796652102.2896802, "t1": 1796652111.658494, "tg": 54.94021676549634, "n": 512, "draft_n": 493, "draft_acc": 264}
+{"arm": "t-mtp2", "test": "text t1 p0", "t0": 1796652111.6585586, "t1": 1796652121.9550617, "tg": 49.96305569355418, "n": 512, "draft_n": 533, "draft_acc": 243}
+{"arm": "t-mtp2", "test": "text t1 p1", "t0": 1796652121.955105, "t1": 1796652132.4611998, "tg": 48.96299537783575, "n": 512, "draft_n": 545, "draft_acc": 238}
+{"arm": "t-mtp2", "test": "text t1 p2", "t0": 1796652132.4612691, "t1": 1796652142.6305695, "tg": 50.59254663870446, "n": 512, "draft_n": 529, "draft_acc": 246}
+{"arm": "t-mtp4", "vram_mib": 6452}
+{"arm": "t-mtp4", "test": "text t0 p0", "t0": 1796652153.2115161, "t1": 1796652160.910327, "tg": 70.01200753882722, "n": 512, "draft_n": 844, "draft_acc": 299}
+{"arm": "t-mtp4", "test": "text t0 p1", "t0": 1796652160.910382, "t1": 1796652167.9809551, "tg": 72.92280600107601, "n": 512, "draft_n": 811, "draft_acc": 308}
+{"arm": "t-mtp4", "test": "text t0 p2", "t0": 1796652167.9810362, "t1": 1796652174.877639, "tg": 74.76736157393636, "n": 512, "draft_n": 788, "draft_acc": 313}
+{"arm": "t-mtp4", "test": "text t1 p0", "t0": 1796652174.877751, "t1": 1796652182.7564192, "tg": 65.35780520560209, "n": 512, "draft_n": 888, "draft_acc": 288}
+{"arm": "t-mtp4", "test": "text t1 p1", "t0": 1796652182.7564719, "t1": 1796652190.6284807, "tg": 65.44159824006924, "n": 512, "draft_n": 880, "draft_acc": 289}
+{"arm": "t-mtp4", "test": "text t1 p2", "t0": 1796652190.6285315, "t1": 1796652198.5665755, "tg": 64.91090501934053, "n": 512, "draft_n": 887, "draft_acc": 287}
+{"arm": "v-nodraft", "vram_mib": 7124}
+{"arm": "v-nodraft", "test": "page ijs-p1-text", "t0": 1796652207.1124327, "t1": 1796652229.4508796, "tg": 29.46994313678075, "n": 643, "prompt_n": 329, "pp_s": 0.501111, "wall_s": 22.338446855545044, "draft_n": 0, "draft_acc": 0, "finish": "stop", "sim": 0.863, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-nodraft", "test": "page ijs-p12-table", "t0": 1796652229.4530816, "t1": 1796652249.1695626, "tg": 29.4485860379826, "n": 573, "prompt_n": 328, "pp_s": 0.24206999999999998, "wall_s": 19.71648097038269, "draft_n": 0, "draft_acc": 0, "finish": "stop", "sim": 0.808, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-nodraft", "test": "page wavpack-p2-dense", "t0": 1796652249.1710386, "t1": 1796652278.050845, "tg": 29.386394246395888, "n": 841, "prompt_n": 328, "pp_s": 0.240668, "wall_s": 28.87980628013611, "draft_n": 0, "draft_acc": 0, "finish": "stop", "sim": 0.981, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp2", "vram_mib": 7544}
+{"arm": "v-mtp2", "test": "page ijs-p1-text", "t0": 1796652288.5266676, "t1": 1796652299.015015, "tg": 65.61029995864098, "n": 643, "prompt_n": 329, "pp_s": 0.6516609999999999, "wall_s": 10.488347291946411, "draft_n": 514, "draft_acc": 385, "finish": "stop", "sim": 0.863, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp2", "test": "page ijs-p12-table", "t0": 1796652299.0174863, "t1": 1796652308.4735527, "tg": 62.43591995234786, "n": 573, "prompt_n": 328, "pp_s": 0.241774, "wall_s": 9.456066370010376, "draft_n": 480, "draft_acc": 332, "finish": "stop", "sim": 0.808, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp2", "test": "page wavpack-p2-dense", "t0": 1796652308.4751506, "t1": 1796652322.4295614, "tg": 61.00538634352316, "n": 834, "prompt_n": 328, "pp_s": 0.239934, "wall_s": 13.954410791397095, "draft_n": 712, "draft_acc": 478, "finish": "stop", "sim": 0.977, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp4", "vram_mib": 7544}
+{"arm": "v-mtp4", "test": "page ijs-p1-text", "t0": 1796652333.173755, "t1": 1796652340.6368952, "tg": 94.5441404060008, "n": 643, "prompt_n": 329, "pp_s": 0.615479, "wall_s": 7.463140249252319, "draft_n": 772, "draft_acc": 449, "finish": "stop", "sim": 0.863, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp4", "test": "page ijs-p12-table", "t0": 1796652340.639119, "t1": 1796652347.0570507, "tg": 93.2605705231706, "n": 573, "prompt_n": 328, "pp_s": 0.23466900000000002, "wall_s": 6.417931795120239, "draft_n": 696, "draft_acc": 398, "finish": "stop", "sim": 0.808, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-mtp4", "test": "page wavpack-p2-dense", "t0": 1796652347.0585206, "t1": 1796652356.9214625, "tg": 85.94335361826217, "n": 824, "prompt_n": 328, "pp_s": 0.235901, "wall_s": 9.862941980361938, "draft_n": 1080, "draft_acc": 553, "finish": "stop", "sim": 0.988, "num_recall": 1.0, "num_extra": 0}
+{"arm": "v-hires", "vram_mib": 7858}
+{"arm": "v-128k", "error": "no start: 0.02.035.282 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 353.07 MiB on device 0: cudaMalloc failed: out of memory"}
