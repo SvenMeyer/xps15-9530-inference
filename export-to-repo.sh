@@ -25,6 +25,9 @@ for f in *.sh *.py *.yaml; do
   cpf "$f" "$DST/scripts/"
 done
 
+# per-model tuned profiles (serve.sh / studio-sync.py)
+mkdir -p "$DST/profiles"; cpf profiles/*.json profiles/README.md "$DST/profiles/"
+
 # report generators, data and rendered pages
 cpf reports/*.py reports/*.json reports/*.md reports/*.html "$DST/reports/"
 rm -f "$DST"/reports/*post-draft*.md   # drafts of community posts stay private
@@ -54,7 +57,7 @@ for f in *.txt *.tsv *.power *.ceiling *.vram; do
   cpf "$f" "$DST/data/runs/"
 done
 for f in *.log; do
-  case "$f" in llama-serve-*|*ternary*|*aborted*) continue ;; esac
+  case "$f" in llama-serve-*|medgemma2-serve-*|serve-*|*ternary*|*aborted*) continue ;; esac   # no server logs
   private "$f" && continue
   cpf "$f" "$DST/data/logs/"
 done
