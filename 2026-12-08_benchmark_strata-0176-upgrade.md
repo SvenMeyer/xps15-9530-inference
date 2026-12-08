@@ -70,6 +70,8 @@ Per-task decode is the same within noise (t1-t6 72-85 t/s in all three); the tim
 
 ## `--kv-grow` rejected: it breaks long contexts on 8 GB (found 18:19)
 
+*Full investigation and handover: [2026-12-09_strata-kv-grow-investigation.md](2026-12-09_strata-kv-grow-investigation.md).*
+
 A stress test (one conversation growing in ~10k-token steps, `kvgrow_stress.py`) with `--kv-grow`: fine at 10k/21k/31k, then HTTP 400 at
 ~42k - engine log: "the elastic K/V could not map 4 chunks (the driver has no VRAM left)" / "native ERR the K/V cannot grow to this prompt:
 no VRAM is left". The expert cache is at its floor, so the KV cannot grow past ~32k cells. Without `--kv-grow` (the whole 64k KV reserved at
