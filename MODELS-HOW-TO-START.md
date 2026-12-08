@@ -5,7 +5,7 @@ Stop any running server before starting another (one model fits on the GPU at a 
 
 | Model | Engine | Start | Stop | Port | Speed (decode) | Use |
 |---|---|---|---|---|---|---|
-| **Qwen4-35B-A3B** UD-Q4_K_XL | Strata 0.2.26 official engine | `./serve.sh qwen4-35b-a3b` | `./serve.sh qwen4-35b-a3b stop` | 8099 | 55-67 t/s | **Daily pick** (PatchEval 17/20 at high) |
+| **Qwen4-35B-A3B** UD-Q4_K_XL | Strata engine 0.1.77 (Terminal 0.1.77 / app 0.2.29) | `./serve.sh qwen4-35b-a3b` | `./serve.sh qwen4-35b-a3b stop` | 8099 | ~69 t/s (35 W steady) | **Daily pick** (PatchEval 17/20 at high) |
 | **MedGemma-2 26B-A4B** UD-Q4_K_XL | llama.cpp (Unsloth b13029-mix) | `./serve.sh medgemma2-26b-a4b` | `./serve.sh medgemma2-26b-a4b stop` | 8097 | ~33 t/s | Medical Q&A |
 | **MedGemma-2 E4B** UD-Q6_K_XL | llama.cpp (Unsloth b13029-mix) | `./serve.sh medgemma2-e4b` | `./serve.sh medgemma2-e4b stop` | 8096 | 65-74 t/s text, 110-126 t/s page copy | PDF page -> Markdown (vision) |
 | Qwen3.8-Flash-Next GSQ IQ3_S | Strata (`strata launch`) | see below | `strata launch --stop` | 8099 | ~20-29 t/s | Previous daily pick |
@@ -16,7 +16,7 @@ Retired (tested, not worth running): Inkling-2-Mini (PatchEval 1/6), Ornith-1.5-
 ## What each start uses
 
 **Qwen4-35B-A3B** (`qwen4-35b-strata-official-serve.sh`, called by serve.sh with `EFFORT=high`)
-- 64k context, int8 KV, built-in MTP drafter with `--spec 2`, learned expert profile
+- 64k context, int8 KV, learned expert profile, **DFlash2 drafter** (`--spec 6 --draft-conf 0.35`): 69 t/s vs 62 with the Dec-7 MTP drafter (`SPEC=4 EXTRA="--spec-min-p 0.5"` switches back); engine 0.1.77 + Terminal 0.1.77 server (`2026-12-08_benchmark_strata-0176-upgrade.md`)
 - `--vram-reserve-mib 160 --pool-affinity p-cores --pool-workers 5`, `STRATA_ROUTE_TAIL_SKIP=0`
 - Thinking level: `EFFORT=off|low|high` (high = default; xhigh only per request). Report: `2026-12-06_benchmark_model-pick-day.md`
 

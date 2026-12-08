@@ -7,6 +7,6 @@
   },
   "port": 8099,
   "served_model_name": "qwen4-35b-a3b-udq4kxl-strata",
-  "measured": "55-67 t/s decode, PatchEval 17/20 at high - 2026-12-06_benchmark_model-pick-day.md",
+  "measured": "69.4 t/s decode at the steady 35 W GPU state (Strata engine 0.1.77, DFlash2 drafter --spec 6 --draft-conf 0.35; MTP drafter 62.3, none 47.1), agent suite 8/8, 64k stress-tested - 2026-12-08_benchmark_strata-0176-upgrade.md; PatchEval 17/20 at high with the older setup - 2026-12-06_benchmark_model-pick-day.md",
   "studio": "Strata runs outside Studio's llama.cpp path: add http://127.0.0.1:8099/v1 under Settings > Connections"
 }
