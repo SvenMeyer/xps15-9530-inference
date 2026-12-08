@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Overnight 2026-12-09 (start after 01:30): see 2026-12-09_handover_overnight-patcheval.md. Unattended; one log, one summary.
+# Overnight 2026-12-09 (start when the user says go; nothing to download): see 2026-12-09_handover_overnight-patcheval.md. Unattended; one log, one summary.
 #  A: PatchEval 20 tasks at high on OUR default (qwen4-35b-strata-official-serve.sh: engine 0.1.77, DFlash2 drafter, --spec 6 --draft-conf 0.35)
 #  B: Strata's OWN stock setup of the same UD-Q4_K_XL files (strata 0.2.29 / Control 0.1.77, prepared 2026-12-08: its run config chose
-#     MTP off on this card), its quick tuner, a 3-prompt speed trace, then PatchEval 20 tasks at high on it.
+#     MTP off on this card; the 0.2.29 plan lists the MTP sidecar on - record what launch uses), its quick tuner, a 3-prompt speed trace, then PatchEval 20 tasks at high on it.
 # B needs no download (plan: "Nothing to download"); if the plan ever wants one it needs ALLOW_STRATA_FETCH=1 and stays under ~2 GB.
 # Usage: [PHASES="A B"] [ALLOW_STRATA_FETCH=1] [TUNE=quick|skip] ./overnight-20261209.sh > overnight-20261209.log 2>&1
 set -uo pipefail
