@@ -65,6 +65,28 @@ Notes:
   (`~/.local/state/strata/launch/ud-q4_k_xl-64k.engine.log`).
 - A's draft acceptance over the run: 180,659 of 320,295 drafts (56%, all draft kinds).
 
+## Why PatchEval decode (52.6) is below the 69.4 t/s speed trace
+
+Phase A's engine log split by prompt length (`strata serve:` lines of `strata-serve-qwen4-35b-official-20261209-0030.log.engine`):
+
+| prompt | replies | decode t/s | DFlash2 drafts accepted |
+|---|---:|---:|---:|
+| < 4k | 78 | 62.6 | 52% |
+| 4-16k | 251 | 59.2 | 58% |
+| 16-32k | 279 | 55.6 | 55% |
+| 32-48k | 130 | 52.6 | 57% |
+| all | 751 | **56.3** | 56% |
+
+1. **Context length (main cause):** the trace uses 0.1-4k-token prompts; agent sessions grow to 20-60k, and every decoded token reads the
+   bigger K/V, so decode falls from ~63 to ~53 t/s as a task goes on.
+2. **Agent replies:** short tool calls, diffs and reasoning (100-500 tokens per reply) - lower draft acceptance than the trace prompts and a
+   fixed cost per reply.
+3. **Counting:** BenchKit's 52.6 is client-side per-request streaming; the engine's own figure for the same run is 56.3.
+4. **Thermals/CPU:** the trace waits for a cool box at steady 35 W; overnight the SEN6 400 MHz brake hit a few times, and container builds/pytest
+   compete with the engine's 5 pool workers.
+
+Strata's own setup shows the same ratio (47.9 trace -> 40.5 PatchEval), so the comparison between the setups holds.
+
 ## Thermals
 
 The SEN6 400 MHz firmware brake hit briefly in both phases (seen ~02:31 in A and during B's speed trace); SEN6 otherwise 54-62 C. Phase A
