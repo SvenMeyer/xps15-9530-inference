@@ -1,3 +1,5 @@
+*Done 2026-12-09 07:02: ours 17/20 in 2 h 43 m, Strata own 16/20 in 3 h 41 m - see `2026-12-09_benchmark_qwen4-patcheval-ours-vs-strata-own.md`.*
+
 # Handover: overnight PatchEval, Qwen4-35B-A3B on Strata 0.1.77 - ours (DFlash2) vs Strata's own setup
 
 *Updated 2026-12-09. Start when the user says go; there is no 01:30 wait any more, because nothing needs downloading.*
@@ -56,7 +58,7 @@ cd ~/Downloads/AI-Runtime
   - Then: a health check, `strata models inspect` -> `strata-own-runconfig-<ts>.txt`, a 3-prompt speed trace
     (`qwen4-strata-own-trace-<ts>.jsonl`), and PatchEval 20 at high. Label `qwen4-strata-own-0177-high-pi18-t1-20-<ts>`.
 - Progress: `overnight-20261209-summary.txt` (one line per task). Full logs: `benchkit-patcheval-<label>.log`, `strata-launch-own-<ts>.log`.
-  Per-task lines: `grep -aE '(✓|✗) [0-9]+/20' benchkit-patcheval-<label>.log`.
+  Per-task lines: `grep -aE '(✓|✗|!) +[0-9]+/20' benchkit-patcheval-<label>.log`.
 
 ## Things that may need you
 
