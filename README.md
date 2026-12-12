@@ -1,3 +1,5 @@
+> **Archived / Consolidated (2026-12-12):** All active launchers, profiles, benchmark harnesses, reports, and data from this lab workspace have been consolidated into **[SvenMeyer/local-llm-bench](https://github.com/SvenMeyer/local-llm-bench)** (interactive reports at **[svenmeyer.github.io/local-llm-bench](https://svenmeyer.github.io/local-llm-bench/)**). This repository is kept as historical reference only.
+
 # AI-Runtime
 
 Local LLM inference on this machine: **i7-13700H + RTX 4070 Laptop 8 GB**,
